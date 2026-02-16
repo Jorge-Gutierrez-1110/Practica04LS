@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText android:id="@+id/etNombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre del Evento" android:layout_marginBottom="10dp"/>
+        <EditText android:id="@+id/etDisciplina" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Disciplina" android:layout_marginBottom="10dp"/>
+        <EditText android:id="@+id/etCapacidad" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Capacidad" android:inputType="number" android:layout_marginBottom="10dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Categoría (Spinner):"/>
+        <Spinner android:id="@+id/spCategoria" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp"/>
+
+        <androidx.appcompat.widget.SwitchCompat android:id="@+id/swVip" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="¿Es Evento VIP? (Switch)" android:layout_marginBottom="20dp"/>
+
+        <Button android:id="@+id/btnRegistrar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Registrar" />
+        <Button android:id="@+id/btnBuscar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Buscar" />
+        <Button android:id="@+id/btnLimpiar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Limpiar" />
+        <Button android:id="@+id/btnImprimir" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Imprimir" />
+        <Button android:id="@+id/btnEliminar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Eliminar" />
+    </LinearLayout>
+</ScrollView>
